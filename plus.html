@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>정수의 덧셈</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>정수의 덧셈</h1>
+        
+        <div class="input-section">
+            <div class="input-group">
+                <label for="num1">첫 번째 정수:</label>
+                <input type="number" id="num1" value="5" step="1">
+            </div>
+            <div class="plus-sign">+</div>
+            <div class="input-group">
+                <label for="num2">두 번째 정수:</label>
+                <input type="number" id="num2" value="-3" step="1">
+            </div>
+            <button id="calculateBtn">계산하기</button>
+            <button id="resetBtn">다시하기</button>
+        </div>
+
+        <div class="speed-control">
+            <label>속도 조절:</label>
+            <button id="speedSlow" class="speed-btn">느리게</button>
+            <button id="speedNormal" class="speed-btn active">보통</button>
+            <button id="speedFast" class="speed-btn">빠르게</button>
+        </div>
+
+        <div class="animation-area" id="animationArea">
+            <div class="circles-wrapper">
+                <div class="circle-area first-num-area" id="firstNumArea">
+                    <!-- 첫 번째 수 원들이 동적으로 생성됩니다 -->
+                </div>
+                <div class="divider"></div>
+                <div class="circle-area second-num-area" id="secondNumArea">
+                    <!-- 두 번째 수 원들이 동적으로 생성됩니다 -->
+                </div>
+            </div>
+            <div class="result-display" id="resultDisplay"></div>
+        </div>
+
+        <div class="result-section" id="resultSection">
+            <div class="result-text">결과: <span id="resultValue">0</span></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
